@@ -1,0 +1,1 @@
+#INTRODUCTION: Wits Services is an online platform, designed to help Wits community to access services easier. This document will provide an overview of Wits services, the functionality of it, decisions made to make it better and the constrains faced when making the Application.
