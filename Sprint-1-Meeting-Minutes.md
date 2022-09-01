@@ -13,10 +13,14 @@
 **Present**:
 
 Nico Govindsamy(client)
+
 .Lindokuhle Mabena
+
 .Bonginkosi Mnguni
 .Given Mathebula
+
 .Nkosinathi Chuma
+
 Khotsofalang Tsunyane
 
 **Missing Members**: 
