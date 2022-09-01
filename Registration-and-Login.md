@@ -1,0 +1,3 @@
+REGISTRATION: The registration page requires you to enter your email address, your password and your password confirmation. The details are stored in our database where password is encrypted.
+
+Login in the login page you will only be required to enter an email address and password and click/press the login button. if the credentials are correct, you will be taken to the home page, where you can view our range of services.
