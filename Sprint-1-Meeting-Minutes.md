@@ -10,13 +10,14 @@
 
 **Time** : 14:15
 
-**Present**:
+**Members Present**:
 
 Nico Govindsamy(client)
 
 .Lindokuhle Mabena
 
 .Bonginkosi Mnguni
+
 .Given Mathebula
 
 .Nkosinathi Chuma
