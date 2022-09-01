@@ -23,10 +23,12 @@ Nico Govindsamy(client)
 
 Khotsofalang Tsunyane
 
-**Missing Members**: 
+**Missing Members**:
+ 
 none
 
 **Engagements**:
+
 We opened the meeting by discussing what our software application is all about since our clients did not know anything about our project. We presented our idea and also asked him to add more features that can go into our app. Our client is happy about our idea.
 Platform: Android Studios, VS code,React, Flutter(The latter two can build both Android and ios) ,SQL(Relation database) vs Firebase(key based database), python Django for flutter APIs and Node and Express APIs.
  
