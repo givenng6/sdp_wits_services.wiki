@@ -31,10 +31,7 @@ none
 
 **Engagements**:
 
-We opened the meeting by discussing what our software application is all about since our clients did not know anything about our project. We presented our idea and also asked him to add more features that can go into our app. Our client is happy about our idea.
-Platform: Android Studios, VS code,React, Flutter(The latter two can build both Android and ios) ,SQL(Relation database) vs Firebase(key based database), python Django for flutter APIs and Node and Express APIs.
- 
-Take 5-6 user stories and implement it in a mobile app(same as first semester).
+We opened the meeting by discussing what our software application is all about since our clients did not know anything about our project. We presented our idea and also asked him to add more features that can go into our app. Our client is happy about our idea. We agreed on creating a cross platform application using flutter on the frontend. The client gave use five user stories(they are fully document on Taiga) that must be implemented this sprint.
  
 We mainly spoke about keeping up code coverage as we are adding functionality, instead of having to write a large amount of tests near the end of the sprint.
 
