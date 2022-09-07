@@ -1,4 +1,4 @@
-
+                             **SPRINT PLANNING**
 **Software Design Project**: Wits Services
 
 **Meeting Title**: Sprint Planning
@@ -36,8 +36,9 @@ We opened the meeting by discussing what our software application is all about s
 We mainly spoke about keeping up code coverage as we are adding functionality, instead of having to write a large amount of tests near the end of the sprint.
 
 **Conclusion**:
-Everyone needs to start working on the project as soon as possible so that we finish the sprint at least three days before marking. 
-
+Everyone needs to start working on the project as soon as possible so that we finish the sprint at least three days before marking.
+ 
+                               **SCRUM BACKLOG REFINEMENT**
 
 **Group name**: No Group Name Yet
 
@@ -93,4 +94,36 @@ We will add the majority of user stories  to our backlog (assuming they make sen
  Nico Govindsamy(client) thinks it looks good so far, we we want to make our error messages consistent and descriptive when incorrect details are entered or if users already exist
 
 Overall Nico is happy about our project and doesn't really have anything to say about the project, so he suggested that we should start planning for sprint 2
+                                 **SPRINT RETROSPECTIVE**
+
+**Group name**: No Group Name Yet
+
+**Venue**: microsoft meetings
+
+**Date**: 21/08/2022
+
+**Time** : 14:15
+
+**Members Present**:
+
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+**Missing Members**:
+ 
+none
+
+**Engagements**:
+
+
+The teamwork amongst the members was excellent, working together consistently helped speed up the work process and we can improve it by increasing the number of members who meet regularly. 
+The sprint as a whole went well, but we feel like we didn't devote enough time to testing early in the next sprint. We think it would be more productive if we worked together more frequently, and preferably started working earlier in the sprint so that we can get more done early on in the sprint and have less of a crunch near the end of it.
 
