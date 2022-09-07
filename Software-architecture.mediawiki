@@ -4,6 +4,7 @@
 **4 + 1 ARCHITECTURE**
 
 
+
 **Logical View**
 The logical view is concerned with the functionality provided to users and focuses on the
 decomposition of the system into a set of key abstractions, namely objects and classes.
@@ -18,6 +19,7 @@ object and how objects transition between states Models and object’s lifetime 
 termination
 
 
+![Class diagram](https://user-images.githubusercontent.com/101056530/188844007-23c818c9-18dc-49e5-bae3-69eafb1505b5.jpg)
 
 **1.2 Development View**: The development view is concerned with software administration from
 the point of view of the programmer
