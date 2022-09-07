@@ -74,11 +74,17 @@ We setup our GitHub.
 We chose the following user stories for our Taiga:
 
 Login
+
 Registration
+
 Homepage
+
 Categories on the Home Page
+
 Navigation Bar
+
 Logout
+
 Need to keep software architecture in mind for this Sprint since our old diagrams will need updates.
 
 We will add the majority of user stories  to our backlog (assuming they make sense to be in the backlog) and slowly throughout the sprints take all the user stories from our backlog and start working on them until we make a complete App as much functionality aa we need.
