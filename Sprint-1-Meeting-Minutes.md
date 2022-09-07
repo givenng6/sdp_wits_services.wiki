@@ -94,6 +94,8 @@ We will add the majority of user stories  to our backlog (assuming they make sen
  Nico Govindsamy(client) thinks it looks good so far, we we want to make our error messages consistent and descriptive when incorrect details are entered or if users already exist
 
 Overall Nico is happy about our project and doesn't really have anything to say about the project, so he suggested that we should start planning for sprint 2
+
+
                                  **SPRINT RETROSPECTIVE**
 
 **Group name**: No Group Name Yet
