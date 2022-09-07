@@ -129,3 +129,33 @@ none
 The teamwork amongst the members was excellent, working together consistently helped speed up the work process and we can improve it by increasing the number of members who meet regularly. 
 The sprint as a whole went well, but we feel like we didn't devote enough time to testing early in the next sprint. We think it would be more productive if we worked together more frequently, and preferably started working earlier in the sprint so that we can get more done early on in the sprint and have less of a crunch near the end of it.
 
+                              **SPPRINT REVIEW**
+
+
+
+**Group name**: No Group Name Yet
+
+**Venue**: microsoft meetings
+
+**Date**: 21/08/2022
+
+**Time** : 14:15
+
+**Members Present**:
+
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+**Missing Members**:
+ 
+none
+
+Nico thinks it looks good so far. We want the error message to be consistent and descriptive when wrong details are entered or when the user already exists. We will meet again in a few days to plan Sprint 2 as we discuss the project.
