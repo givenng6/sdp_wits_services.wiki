@@ -11,7 +11,7 @@ The logical view is concerned with the functionality provided to users and focus
 decomposition of the system into a set of key abstractions, namely objects and classes.
 We represent it in UML using class diagrams and state diagrams
 
-https://github.com/givenng6/sdp_wits_services/blob/master/Logical%20View.jfif
+
 
 **Class Diagram**: Static view of the classes/objects in a system
 
@@ -22,7 +22,7 @@ object and how objects transition between states Models and object’s lifetime 
 termination
 
 
-![Class diagram](https://user-images.githubusercontent.com/101056530/188844007-23c818c9-18dc-49e5-bae3-69eafb1505b5.jpg)
+
 
 **1.2 Development View**: The development view is concerned with software administration from
 the point of view of the programmer
