@@ -37,3 +37,48 @@ We mainly spoke about keeping up code coverage as we are adding functionality, i
 
 **Conclusion**:
 
+
+**Group name**: No Group Name Yet
+
+**Venue**: microsoft meetings
+
+**Date**: 21/08/2022
+
+**Time** : 14:15
+
+**Members Present**:
+
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+**Missing Members**:
+ 
+none
+
+**Engagements**:
+
+
+Platform: Decided on Flutter.
+
+We setup our GitHub.
+
+We chose the following user stories for our Taiga:
+
+Login
+Registration
+Homepage
+Categories on the Home Page
+Navigation Bar
+Logout
+Need to keep software architecture in mind for this Sprint since our old diagrams will need updates.
+
+We will add the majority of user stories  to our backlog (assuming they make sense to be in the backlog) and slowly throughout the sprints take all the user stories from our backlog and start working on them until we make a complete App as much functionality aa we need.
+
