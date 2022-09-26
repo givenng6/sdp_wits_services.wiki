@@ -74,6 +74,8 @@ of a system. It encapsulates the system's functionality by incorporating use cas
 actors, and their relationships. It models the tasks, services, and functions required by a
 system/subsystem of an application
 
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/student_use_case_diagram.jfif>
+
 
 
 **Logical View**
