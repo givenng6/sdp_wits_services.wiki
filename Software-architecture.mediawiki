@@ -5,13 +5,9 @@
 <img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Software-architecture-description-with-4-1-views.png>
 
 
-We expect everyone who wrote codes to write tests for their codes React testing library and cypress are useful for this sprint. We revisited the rubric to make sure that we are not missing anything that is needed for sprint 3. We assigned the work among ourselves and set a date when everyone completed their task.
-
-Conclusion:
-
-Everyone have to work smart and makes sure that they completed their assigned task at least 3 days before the marking of sprint
 
 **Logical View**
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Logical%20View.jfif>
 The logical view is concerned with the functionality provided to users and focuses on the
 decomposition of the system into a set of key abstractions, namely objects and classes.
 We represent it in UML using class diagrams and state diagrams
