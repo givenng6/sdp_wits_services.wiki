@@ -65,6 +65,7 @@ Represented in UML using activity diagrams and sequence diagrams
 physical connections between distributed parts
 Depicts the system from a system engineer’s point of view
 Here we represent it in UML using deployment diagrams
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Physical%20View.jfif>
 
 
 
