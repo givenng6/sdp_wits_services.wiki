@@ -51,6 +51,10 @@ Represented in UML using activity diagrams and sequence diagrams
 
 <img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Activity_diagram3.jfif>
 
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Activity_diagram4.jfif>
+
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Activity_diagram5.jfif>
+
 **1.3.2 Sequence Diagram:** show how components/objects in a system interact over time
 
 <img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Sequence%20Diagram.jfif>
@@ -59,6 +63,8 @@ Represented in UML using activity diagrams and sequence diagrams
 physical connections between distributed parts
 Depicts the system from a system engineer’s point of view
 Here we represent it in UML using deployment diagrams
+
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Component%20Diagram.jfif>
 
 **1.4.1 Development Diagram:** model the physical deployment of artifacts on nodes
 
