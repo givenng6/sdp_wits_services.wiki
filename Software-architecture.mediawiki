@@ -7,10 +7,11 @@
 
 
 **Logical View**
-<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Logical%20View.jfif>
 The logical view is concerned with the functionality provided to users and focuses on the
 decomposition of the system into a set of key abstractions, namely objects and classes.
 We represent it in UML using class diagrams and state diagrams
+
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Logical%20View.jfif>
 
 
 
@@ -22,6 +23,7 @@ We represent it in UML using class diagrams and state diagrams
 object and how objects transition between states Models and object’s lifetime from creation to
 termination
 
+<img src=
 
 
 
