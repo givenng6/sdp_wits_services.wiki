@@ -77,6 +77,8 @@ The logical view is concerned with the functionality provided to users and focus
 decomposition of the system into a set of key abstractions, namely objects and classes.
 We represent it in UML using class diagrams and state diagrams
 
+
+
 **Class Diagram**: Static view of the classes/objects in a system
 
 
