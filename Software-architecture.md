@@ -34,6 +34,8 @@ Focuses on components: modules of classes that represent independent systems or
 subsystems with the ability to interface with the rest of the system.
 Represented in UML using component diagrams
 
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Component%20Diagram.jfif>
+
 **1.3 Process View:** The process view is concerned with the dynamic aspects of the system,
 explaining the system processes and how they communicate
 Focuses on the runtime behaviour of the system
@@ -64,7 +66,7 @@ physical connections between distributed parts
 Depicts the system from a system engineer’s point of view
 Here we represent it in UML using deployment diagrams
 
-<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Component%20Diagram.jfif>
+
 
 **1.4.1 Development Diagram:** model the physical deployment of artifacts on nodes
 
