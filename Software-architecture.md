@@ -45,6 +45,9 @@ Represented in UML using activity diagrams and sequence diagrams
 
 <img src="https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/activity_diagram1.jfif">
 
+**login page**
+<img src="https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Login%20page.jfif">
+
 
 
 <img src="https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/Activity_diagram2.jfif">
