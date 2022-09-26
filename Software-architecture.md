@@ -77,6 +77,7 @@ system/subsystem of an application
 <img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/student_use_case_diagram.jfif>
 
 
+<img src=https://github.com/givenng6/sdp_wits_services/blob/master/Wiki/staff_use_case_diagram.jfif>
 
 **Logical View**
 The logical view is concerned with the functionality provided to users and focuses on the
