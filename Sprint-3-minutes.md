@@ -19,3 +19,7 @@ We expect everyone who wrote codes to write tests for their codes React testing 
 Conclusion:
 
 Everyone have to work smart and makes sure that they completed their assigned task at least 3 days before the marking of sprint
+
+
+                                       **Sprint Refinement**
+
