@@ -1,6 +1,34 @@
                                      **Sprint Planning**
 
+Software Design Project: Wits Services
 
+Meeting Title: Sprint Planning
+
+Group name: No Group Name Yet
+
+Venue: Microsoft meetings
+
+Date :08/09/2022
+
+Time : 14:15
+
+Members Present:
+
+Nico Govindsamy(client)
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+Missing Members:
+
+none
 Engagements:
 
 We opened the meeting by discussing what we did well for sprint 2 and what we have to do for the sprint to improve. Here are a few points worth mentioning.
@@ -23,3 +51,32 @@ Everyone have to work smart and makes sure that they completed their assigned ta
 
                                        **Sprint Refinement**
 
+Software Design Project: Wits Services
+
+Meeting Title: Sprint Planning
+
+Group name: No Group Name Yet
+
+Venue: Microsoft meetings
+
+Date :08/09/2022
+
+Time : 14:15
+
+Members Present:
+
+Nico Govindsamy(client)
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+Missing Members:
+
+none
