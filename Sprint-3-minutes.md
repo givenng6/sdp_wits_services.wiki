@@ -1,4 +1,4 @@
-                                     **Sprint Planning**
+                                     Sprint Planning
 
 **Design Project**: Wits Services
 
@@ -10,7 +10,7 @@
 
 **Date** :26/09/2022
 
-**Time **: 14:15
+**Time**: 14:15
 
 **Members Present:**
 
