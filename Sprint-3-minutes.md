@@ -80,3 +80,7 @@ Khotsofalang Tsunyane
 **Missing Members:**
 
 none
+
+Engagements
+
+We’ve discussed product backlog item with our client and they’ve provided feedback. Given that the student has login details and subscribed in campus control services/ protection services they should be able to book a ride from one of Wits campus to their residents. The have an option to choose their coursellor. on the other hand the staff that works under campus control should be able to see the details of the student that booked the ride and accept or reject the ride. the driver can update the student about the time and the place they are currently at.
