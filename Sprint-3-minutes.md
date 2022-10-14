@@ -119,3 +119,7 @@ Khotsofalang Tsunyane
 none
 
 Engagements
+
+Having more sprint meetings helped with making sure everyone knew what was going on and we found face to face meetings been more productive than online meetings We've become much better and quicker at solving problems and using flutter/dart , and firebase
+
+Unfortunately with how much other work we've had to do this week we haven't been able to do much testing and get our testing coverage to 80%. We likely won't be able to get 80% coverage before Sprint 4 closes and will need to finish it off during the week period before the final marking starts.
