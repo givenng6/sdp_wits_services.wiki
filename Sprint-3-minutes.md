@@ -1,4 +1,4 @@
-                                    **Sprint Planning**
+                                   _ Sprint Planning_
 
 **Design Project**: Wits Services
 
