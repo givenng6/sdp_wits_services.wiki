@@ -85,6 +85,167 @@ Engagements
 
 We’ve discussed product backlog item with our client and they’ve provided feedback. Given that the student has login details and subscribed in campus control services/ protection services they should be able to book a ride from one of Wits campus to their residents. The have an option to choose their coursellor. on the other hand the staff that works under campus control should be able to see the details of the student that booked the ride and accept or reject the ride. the driver can update the student about the time and the place they are currently at.
 
+                                              **Daily Scrum**
+**Sprint3**
+
+**26 September 2022**
+
+**Given NG Mathebula**
+No update 
+
+**Nkosinathi Chuma**
+Working on campus control frontend
+
+​​**Khotsofalang Tsunyane**
+Working on ccdu frontend
+**Lindokuhle Mabena**
+No update
+	
+**Bonginkosi Mnguni**
+	-No update
+
+
+**27 September 2022**
+
+**Given NG Mathebula**
+Adding navigation for the list in Menu 
+
+**Nkosinathi Chuma**
+No Update
+
+**​​Khotsofalang Tsunyane**
+-no update
+**Lindokuhle Mabena**
+Building campus control backend
+	
+**Bonginkosi Mnguni**
+	Building Staff CCUD backend
+**28 September 2022**
+
+**Given NG Mathebula**
+Added the subscription tabs on all routes.
+
+**Nkosinathi Chuma**
+- no update
+**​​Khotsofalang Tsunyane**
+-fixing some bugs on ccdu frontend
+**Lindokuhle Mabena**
+Finishing up campus control backend
+	
+**Bonginkosi Mnguni**
+	-No updates
+
+
+**29 September 2022**
+
+**Given NG Mathebula**
+Started with the CCDU page and added basic styling to the screen.
+**Nkosinathi Chuma**
+Finished up with campus control frontend
+
+**​​Khotsofalang Tsunyane**
+-no update
+**Lindokuhle Mabena**
+-  Campus control Landing page is almost done, I am still trying to animate it so that it runs smooth
+**Bonginkosi Mnguni**
+	Building Staff CCUD backend
+
+
+**30 September 2022**
+
+**Given NG Mathebula**
+Created the form for CCDU consultations, added date and time picker.
+**Nkosinathi Chuma**
+No update
+
+**​​Khotsofalang Tsunyane**
+Learning more on how to connect frontend with apis
+**Lindokuhle Mabena**
+No updates
+	
+**Bonginkosi Mnguni**
+	Building Staff CCUD backend
+
+
+**03 October 2022**
+
+**Given NG Mathebula**
+Refactoring the state management of the app.
+**Nkosinathi Chuma**
+Integrating campus control frontend with Given’s API’s
+
+**​​Khotsofalang Tsunyane**
+-no update
+**Lindokuhle Mabena**
+Adding more tests to stuff authentication, Login and recovery to be specific.
+	
+**Bonginkosi Mnguni**
+	No update
+
+**04 October 2022**
+
+**Given NG Mathebula**
+Continued with refactoring of the state management and few functionalities were live again.
+**Nkosinathi Chuma**
+Fixing failing tests
+
+**​​Khotsofalang Tsunyane**
+
+**Lindokuhle Mabena**
+Same as yesterday, adding more testes to the staff authentication, I left would the signup part.
+	
+**Bonginkosi Mnguni**
+	Building Staff CCUD backend
+
+**05 October 2022**
+
+**Given NG Mathebula**
+Creating students CCDU apis and http requests on the app.
+**Nkosinathi Chuma**
+Writing tests for the campus control students part
+
+**​​Khotsofalang Tsunyane**
+Checking the minutes and everything we need for sprint 3
+**Lindokuhle Mabena**
+No update
+	
+**Bonginkosi Mnguni**
+	Building Staff CCUD backend
+
+**06 October 2022**
+
+**Given NG Mathebula**
+Fixed the subscription tabs on the menu and built a dashboard for CCDU.
+**Nkosinathi Chuma**
+Writing tests for the campus control students part 
+
+**​​Khotsofalang Tsunyane**
+No update
+**Lindokuhle Mabena**
+Campus control is almost done, Just need to make that after a student is dropped off, they are removed from the list of students that need an escort.
+	
+**Bonginkosi Mnguni**
+	Building Staff CCUD backend
+
+**07 October 2022**
+
+**Given NG Mathebula**
+Writing APIS for the students Campus control.
+**Nkosinathi Chuma**
+Writing other tests to increase coverage
+
+**​​Khotsofalang Tsunyane**
+Making some changes to the code since the were some warnigs
+**Lindokuhle Mabena**
+All done, Just adding animations to all the pages.
+	
+**Bonginkosi Mnguni**
+	No updates
+
+	
+
+
+
                                                   **sprint retrospective**
 
 
