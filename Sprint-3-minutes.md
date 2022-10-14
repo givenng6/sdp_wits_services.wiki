@@ -61,7 +61,7 @@ Everyone have to work smart and makes sure that they completed their assigned ta
 
 **Date** :28/09/2022
 
-**Time **: 14:15
+**Time**: 14:15
 
 **Members Present:**
 
@@ -259,7 +259,7 @@ All done, Just adding animations to all the pages.
 
 **Date** :08/10/2022
 
-**Time **: 14:15
+**Time**: 14:15
 
 **Members Present:**
 
