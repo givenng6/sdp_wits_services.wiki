@@ -16,8 +16,6 @@
 
 .Lindokuhle Mabena
 
-.Bonginkosi Mnguni
-
 .Given Mathebula
 
 .Nkosinathi Chuma
@@ -25,8 +23,8 @@
 Khotsofalang Tsunyane
 
 Missing Members:
+.Bonginkosi Mnguni
 
-none
 Engagements:
 We started the meeting by talking about what we did well in sprint 3 and what we need to accomplish in sprint 3 to keep the grades we received in sprint 2. The following are a few noteworthy points.
 
