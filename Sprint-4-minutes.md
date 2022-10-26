@@ -42,7 +42,27 @@ We were just working on the final touches of the project and trying to be consis
 
 
                                                         **Scrum backlog refinement**
+**Venue**: Microsoft meetings
 
+**Date** :26/09/2022
+
+**Time**: 18:00
+
+**Members Present**:
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+Missing Members:
+
+none
 
 howcases the work done on the sprint. Highlights the things that the dev team has accomplished well and those that still need to be polished.
 
@@ -87,6 +107,7 @@ Missing Members:
 none
 
 **Engagement**
+
 we opened by showing the work done on the sprint. Highlights the things that the dev team has accomplished well and that we happy about our final app
 
 Clients commends the team’s hard work and provides feedback on the work that has been accomplished in this sprint. He is happy with the work but pointed out that we should make sure that our app always notifies the user everytime when it has to.
