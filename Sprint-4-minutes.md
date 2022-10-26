@@ -39,3 +39,39 @@ We started the meeting by talking about what we did well in sprint 3 and what we
 **Conclusion**:
 
 We were just working on the final touches of the project and trying to be consistent with the work that we have been doing.
+
+
+                                                        **Scrum backlog refinement**
+
+
+**Design Project**: Wits Services
+
+**Meeting Title**: Scrum backlog refinement
+
+**Group name**: No Group Name Yet
+
+**Venue**: Microsoft meetings
+
+**Date** :26/09/2022
+
+**Time**: 18:00
+
+**Members Present**:
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+Missing Members:
+
+none
+
+We moved all the user stories from the backlog into to sprint 4 to finish off our app completely for our last spring.
+
+We added to our backlog a user story for the student to book an appointment with counsellor and the counsellor can accept the appointment if their slots is free. The students receives notifications when its time to collect food from the dining, when the made an appointment to career counselling development unit , requested a ride from campus control, The staff can post the events and this should visible on the student app. If the student liked the the event the notifications pops up an hour before the event takes place.
