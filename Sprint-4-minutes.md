@@ -64,15 +64,6 @@ Missing Members:
 
 none
 
-howcases the work done on the sprint. Highlights the things that the dev team has accomplished well and those that still need to be polished.
-
-Clients commends the team’s hard work and provides feedback on the work that has been accomplished in this sprint. They are happy with the work but pointed out a few things that could be improved, like minimizing the number of clicks to for accomplishing basic functionalities for users Client mentioned that there are more features to be added to the project in the second semester, and was happy that not a lot of members are leaving the team.
-
-Conclusion The team got more insight on what the client has in mind for the future of the project.
-
-Next meeting date and place Next semester
-
-Documents to be included in the meeting report
 
 We moved all the user stories from the backlog into to sprint 4 to finish off our app completely for our last spring.
 
@@ -113,3 +104,37 @@ we opened by showing the work done on the sprint. Highlights the things that the
 Clients commends the team’s hard work and provides feedback on the work that has been accomplished in this sprint. He is happy with the work but pointed out that we should make sure that our app always notifies the user everytime when it has to.
 
 Conclusion The team got more insight on what the client has in mind for the future of the project.
+
+
+                                                   **Sprint retrospective**
+**Design Project**: Wits Services
+
+**Meeting Title**: Sprint review
+
+**Group name**: No Group Name Yet
+
+**Venue**: Microsoft meetings
+
+**Date** :26/09/2022
+
+**Time**: 18:00
+
+**Members Present**:
+
+.Lindokuhle Mabena
+
+.Bonginkosi Mnguni
+
+.Given Mathebula
+
+.Nkosinathi Chuma
+
+Khotsofalang Tsunyane
+
+Missing Members:
+none
+
+**Engagement**
+Having more sprint meetings helped with making sure everyone knew what was going on and we found face to face meetings been more productive than online meetings. We've become much better and quicker at solving problems together even though we dived our team into two different groups to tackle different problems
+
+We managed to finish the sprint on time so as to make sure that the test coverage is above 80% and that our UML diagrams are updated.
