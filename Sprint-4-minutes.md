@@ -8,7 +8,7 @@
 
 **Venue**: Microsoft meetings
 
-**Date** :26/09/2022
+**Date** :26/10/2022
 
 **Time**: 18:00
 
@@ -42,7 +42,7 @@ We were just working on the final touches of the project and trying to be consis
                                                         **Scrum backlog refinement**
 **Venue**: Microsoft meetings
 
-**Date** :26/09/2022
+**Date** :26/10/2022
 
 **Time**: 18:00
 
@@ -76,7 +76,7 @@ We added to our backlog a user story for the student to book an appointment with
 
 **Venue**: Microsoft meetings
 
-**Date** :26/09/2022
+**Date** :26/10/2022
 
 **Time**: 18:00
 
@@ -113,7 +113,7 @@ Conclusion The team got more insight on what the client has in mind for the futu
 
 **Venue**: Microsoft meetings
 
-**Date** :26/09/2022
+**Date** :26/10/2022
 
 **Time**: 18:00
 
