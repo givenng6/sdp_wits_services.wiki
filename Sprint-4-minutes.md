@@ -135,4 +135,4 @@ none
 **Engagement**
 Having more sprint meetings helped with making sure everyone knew what was going on and we found face to face meetings been more productive than online meetings. We've become much better and quicker at solving problems together even though we dived our team into two different groups to tackle different problems
 
-We managed to finish the sprint on time so as to make sure that the test coverage is above 80% and that our UML diagrams are updated.
+We managed to finish the sprint on time so as to make sure that the test coverage is above 80% and that our UML diagrams are updated. W e are pound of our work and we are now waiting for our final sprint marking.
