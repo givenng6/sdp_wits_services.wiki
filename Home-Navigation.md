@@ -1,1 +1,0 @@
-A logged in user is able to have an overview of the variety of services from different departments
